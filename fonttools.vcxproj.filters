@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\Work\Projects\opencomputersstuff\fonttools++\fonttools\fonttools.cpp">
+      <Filter>fonttools</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Work\Projects\opencomputersstuff\fonttools++\fonttools\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="fonttools">
+      <UniqueIdentifier>{CC587727-166D-3712-A43D-F0BE6A17AC69}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

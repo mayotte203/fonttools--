@@ -1,0 +1,23 @@
+cmake_minimum_required(VERSION 3.5)
+include(CMakePrintHelpers)
+
+project(runtime LANGUAGES CXX)
+
+SET( runtime_src
+  Runtime.cpp
+)
+SOURCE_GROUP(runtime FILES ${runtime_src})
+
+add_executable(runtime ${runtime_src})
+# add_library(runtime STATIC ${runtime_src})
+
+target_compile_features(runtime PRIVATE cxx_std_20)
+target_include_directories(engine PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+target_link_libraries(runtime glfw glad glm stb imgui assimp)
+
+
+
+# target_link_libraries(runtime game)
+# if(MSVC)
+#     target_link_options(runtime PUBLIC /WHOLEARCHIVE:game)
+# endif()
